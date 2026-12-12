@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "p5": "^2.4.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  },
+
+  "scripts": {
+    "deploy": "wrangler deploy"
+  }
+
+
+}
